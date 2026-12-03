@@ -303,6 +303,7 @@ Consistency is the key to becoming a better problem solver.
 | ------- |
 | [0013-roman-to-integer](https://github.com/YashwanthE-byte/code-with-me/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/YashwanthE-byte/code-with-me/tree/master/0069-sqrtx) |
+| [0231-power-of-two](https://github.com/YashwanthE-byte/code-with-me/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/YashwanthE-byte/code-with-me/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/YashwanthE-byte/code-with-me/tree/master/0367-valid-perfect-square) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/YashwanthE-byte/code-with-me/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -327,6 +328,7 @@ Consistency is the key to becoming a better problem solver.
 ## Recursion
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/YashwanthE-byte/code-with-me/tree/master/0231-power-of-two) |
 | [3483-unique-3-digit-even-numbers](https://github.com/YashwanthE-byte/code-with-me/tree/master/3483-unique-3-digit-even-numbers) |
 ## Enumeration
 |  |
@@ -347,6 +349,7 @@ Consistency is the key to becoming a better problem solver.
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/YashwanthE-byte/code-with-me/tree/master/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/YashwanthE-byte/code-with-me/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/YashwanthE-byte/code-with-me/tree/master/0268-missing-number) |
 | [0461-hamming-distance](https://github.com/YashwanthE-byte/code-with-me/tree/master/0461-hamming-distance) |
 ## Stack
