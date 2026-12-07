@@ -308,6 +308,7 @@ Consistency is the key to becoming a better problem solver.
 | [0326-power-of-three](https://github.com/YashwanthE-byte/code-with-me/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/YashwanthE-byte/code-with-me/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/YashwanthE-byte/code-with-me/tree/master/0367-valid-perfect-square) |
+| [0371-sum-of-two-integers](https://github.com/YashwanthE-byte/code-with-me/tree/master/0371-sum-of-two-integers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/YashwanthE-byte/code-with-me/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/YashwanthE-byte/code-with-me/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/YashwanthE-byte/code-with-me/tree/master/3870-count-commas-in-range) |
@@ -356,6 +357,7 @@ Consistency is the key to becoming a better problem solver.
 | [0231-power-of-two](https://github.com/YashwanthE-byte/code-with-me/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/YashwanthE-byte/code-with-me/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/YashwanthE-byte/code-with-me/tree/master/0342-power-of-four) |
+| [0371-sum-of-two-integers](https://github.com/YashwanthE-byte/code-with-me/tree/master/0371-sum-of-two-integers) |
 | [0461-hamming-distance](https://github.com/YashwanthE-byte/code-with-me/tree/master/0461-hamming-distance) |
 ## Stack
 |  |
